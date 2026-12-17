@@ -1,6 +1,0 @@
-{
-  "pack": {
-    "pack_format": 48,
-    "description": "Disables Mekanism jetpack recipes (jetpack, armored jetpack, jetpack module) by overriding them with uncraftable recipes"
-  }
-}
