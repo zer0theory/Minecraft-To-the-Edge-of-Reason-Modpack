@@ -1,0 +1,9 @@
+[display]
+showBeltOnPlayers = true
+beltItemScale = 0.5
+
+[menu]
+releaseToSwap = false
+clipMouseToCircle = false
+allowClickOutsideBounds = false
+displayEmptySlots = false

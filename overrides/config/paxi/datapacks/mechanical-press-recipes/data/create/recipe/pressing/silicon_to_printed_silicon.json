@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ],
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "ae2:silicon"
+    }
+  ],
+  "results": [
+    {
+      "id": "ae2:printed_silicon"
+    }
+  ],
+  "processing_time": 100
+}

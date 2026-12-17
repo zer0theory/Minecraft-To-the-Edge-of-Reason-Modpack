@@ -1,0 +1,305 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "applied_automation"
+	group: "53AAA5AB4CE1DF78"
+	icon: {
+		id: "appliedcreate:brass_pattern_provider"
+	}
+	id: "27A84F5B48FABBD6"
+	images: [ ]
+	order_index: 4
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0EDA19F469FCF775"
+				"170F14B56AF7EDA3"
+			]
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "041B4E4C7950DE2B"
+			rewards: [{
+				count: 16
+				id: "4A683DB597B5024A"
+				item: {
+					count: 1
+					id: "minecraft:oak_planks"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "40F327FF0294F45F"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["041B4E4C7950DE2B"]
+			icon: {
+				id: "create:deployer"
+			}
+			id: "1FD8A32ACBE7DF62"
+			rewards: [{
+				count: 2
+				id: "14841920F85B6C7A"
+				item: {
+					count: 1
+					id: "create:brass_hand"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3197406E793DFD50"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FD8A32ACBE7DF62"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "36A01E60CCBB7CA5"
+			rewards: [{
+				count: 4
+				id: "285A760440CBB343"
+				item: {
+					count: 1
+					id: "create:brass_ingot"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "460EA416593356C6"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36A01E60CCBB7CA5"]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "40B9DA666CB30FAE"
+			rewards: [{
+				count: 2
+				id: "355CD0848BE4C259"
+				item: {
+					count: 1
+					id: "create:depot"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 3L
+				id: "3E05B6E68777B117"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40B9DA666CB30FAE"]
+			icon: {
+				id: "create:andesite_funnel"
+			}
+			id: "07A2F0921F2D3B7A"
+			rewards: [{
+				count: 2
+				id: "13D7358FF4BDB52B"
+				item: {
+					count: 1
+					id: "create:andesite_funnel"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "1011DBAE7AA49C8F"
+				item: { count: 1, id: "create:andesite_funnel" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"07A2F0921F2D3B7A"
+				"7A482499C68FB841"
+			]
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "01BF5F5BB521283A"
+			rewards: [{
+				id: "2A14B304A57D26A6"
+				item: {
+					count: 1
+					id: "create:encased_fan"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "16390A3C2B7EC90F"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01BF5F5BB521283A"]
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "554D8B21FCCD2B8B"
+			rewards: [
+				{
+					id: "5975379379DAED51"
+					item: {
+						count: 1
+						id: "create:hose_pulley"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5D099A20E3370260"
+					item: {
+						count: 1
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6D4772AFF653085D"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["554D8B21FCCD2B8B"]
+			icon: {
+				id: "create:fluid_tank"
+			}
+			id: "054C47652AE34443"
+			rewards: [{
+				count: 3
+				id: "2652B26B4F811C2D"
+				item: {
+					count: 1
+					id: "create:fluid_tank"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "28AB81F87EA0507C"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["554D8B21FCCD2B8B"]
+			icon: {
+				id: "appliedcreate:brass_pattern_provider"
+			}
+			id: "32AAE31A602701F8"
+			rewards: [{
+				id: "032F14711576139B"
+				item: {
+					count: 1
+					id: "appliedcreate:brass_pattern_provider"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7FD58F78B5D87F8E"
+				item: { count: 1, id: "appliedcreate:brass_pattern_provider" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32AAE31A602701F8"]
+			icon: {
+				id: "appliedcreate:kinetic_energy_acceptor"
+			}
+			id: "75B7A53E28ADA140"
+			rewards: [{
+				id: "4DB9CB4214D26480"
+				item: {
+					count: 1
+					id: "appliedcreate:kinetic_energy_acceptor"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "279A76208DBEB459"
+				item: { count: 1, id: "appliedcreate:kinetic_energy_acceptor" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["75B7A53E28ADA140"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "46BB4FCE15858DE6"
+			rewards: [{
+				count: 2
+				id: "6806ECA812DE49F3"
+				item: {
+					count: 1
+					id: "create:precision_mechanism"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6AB9B2E8F95D0314"
+				type: "checkmark"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+	]
+}

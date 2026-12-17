@@ -1,0 +1,375 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "to_the_border"
+	group: "53AAA5AB4CE1DF78"
+	icon: {
+		id: "minecraft:filled_map"
+	}
+	id: "5C39C5B79A80F4F7"
+	images: [ ]
+	order_index: 5
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["46BB4FCE15858DE6"]
+			icon: {
+				id: "ae2:wireless_access_point"
+			}
+			id: "36CEB469790B0723"
+			rewards: [{
+				id: "5525DE97B3934779"
+				item: {
+					count: 1
+					id: "aeinfinitybooster:dimension_card"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0C6F0EB2ADFEF6D7"
+				item: { count: 1, id: "ae2:wireless_access_point" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36CEB469790B0723"]
+			icon: {
+				id: "ae2:wireless_terminal"
+			}
+			id: "062EA684C41C0BA5"
+			rewards: [{
+				count: 4
+				id: "52EECC51AAF578C3"
+				item: {
+					count: 1
+					id: "ae2:item_storage_cell_1k"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1356AAC4D8CB2036"
+				item: { count: 1, id: "ae2:wireless_terminal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["062EA684C41C0BA5"]
+			icon: {
+				id: "ae2:chest"
+			}
+			id: "56D574CBF9706D99"
+			rewards: [{
+				id: "170A289CA6585A7E"
+				item: {
+					count: 1
+					id: "ae2:chest"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "331CAB5955B8B2AD"
+				item: { count: 1, id: "ae2:chest" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["062EA684C41C0BA5"]
+			icon: {
+				id: "aewireless:wireless_transceiver"
+			}
+			id: "156573CF82D309A0"
+			rewards: [{
+				id: "6B213D938923ACDA"
+				item: {
+					count: 1
+					id: "aewireless:wireless_connect"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0407BF01AC50294A"
+				item: { count: 1, id: "aewireless:wireless_transceiver" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["156573CF82D309A0"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "196663BAF32C6DB1"
+			rewards: [{
+				count: 16
+				id: "1CD7CF4D93D711DB"
+				item: {
+					count: 1
+					id: "create:honeyed_apple"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3BCEBD12414E2DF6"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["196663BAF32C6DB1"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "62AE74E706A5201E"
+			rewards: [{
+				count: 2
+				id: "4ADB02DB4183557F"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5C6CE64F8C159F00"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62AE74E706A5201E"]
+			icon: {
+				id: "minecraft:cartography_table"
+			}
+			id: "64B3DC76F941E238"
+			rewards: [{
+				count: 8
+				id: "34657AA6914787F6"
+				item: {
+					count: 1
+					id: "minecraft:map"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "44C4FCB28A4923CD"
+				item: { count: 1, id: "minecraft:cartography_table" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64B3DC76F941E238"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "24C0FA6D0720C9EF"
+			rewards: [{
+				count: 4
+				id: "2A43227AAFF9311C"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "47DA5083C0A35534"
+				type: "checkmark"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24C0FA6D0720C9EF"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "32A0CC33C2DAD03A"
+			rewards: [{
+				count: 4
+				id: "6433D63ACFA8F74F"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "712902B6F28E945C"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["24C0FA6D0720C9EF"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "739E11B6E69B2835"
+			rewards: [{
+				count: 4
+				id: "0A957171C60DFE3A"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "67B4A34FA55A5574"
+				type: "checkmark"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["739E11B6E69B2835"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "114A2B9CE12DEC09"
+			rewards: [{
+				id: "65B7FD5527A34E87"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1521582D4F4D1463"
+				type: "checkmark"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["114A2B9CE12DEC09"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "422FE31CE1BA6FEB"
+			rewards: [{
+				id: "7DB97C32B47E1A86"
+				item: {
+					count: 1
+					id: "minecraft:diamond_block"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "38FAC565CA40DDA2"
+				type: "checkmark"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["422FE31CE1BA6FEB"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "1335DB94E5EEFEC3"
+			rewards: [{
+				id: "54E323C74F6CE23D"
+				item: {
+					count: 1
+					id: "minecraft:netherite_scrap"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "08AA4C0CF603E1AE"
+				type: "checkmark"
+			}]
+			x: 27.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1335DB94E5EEFEC3"]
+			icon: {
+				id: "minecraft:netherite_block"
+			}
+			id: "3A6342ED32A315EF"
+			rewards: [{
+				id: "5DDBC3451353E180"
+				item: {
+					count: 1
+					id: "minecraft:netherite_block"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "12C08C1B30246036"
+				type: "checkmark"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1335DB94E5EEFEC3"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "4D0EBD8208AC6F23"
+			rewards: [{
+				id: "207F5B6C216D9DF7"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "400CF19DD3146673"
+				type: "checkmark"
+			}]
+			x: 30.0d
+			y: 3.0d
+		}
+	]
+}

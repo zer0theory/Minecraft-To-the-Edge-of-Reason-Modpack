@@ -1,0 +1,13 @@
+{
+  general: {
+    require_ultimine_key_for_cycling: true
+    shape_feedback_hotbar_message: false
+  }
+  overlay: {
+    require_sneak_for_menu: true
+    shape_menu_context_lines: 2
+  }
+  rendering: {
+    render_outline: 256
+  }
+}

@@ -1,0 +1,440 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "power_up"
+	group: "53AAA5AB4CE1DF78"
+	icon: {
+		id: "mekanismgenerators:heat_generator"
+	}
+	id: "201B8605F82A2E93"
+	images: [ ]
+	order_index: 1
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3D587511DD52CDC5"]
+			icon: {
+				id: "mekanismgenerators:heat_generator"
+			}
+			id: "149667569D8B0C54"
+			rewards: [{
+				count: 4
+				id: "44881B974423AB4B"
+				item: {
+					count: 1
+					id: "mekanism:basic_universal_cable"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "38111AFDB6EA709D"
+				item: { count: 1, id: "mekanismgenerators:heat_generator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["149667569D8B0C54"]
+			icon: {
+				id: "mekanism:basic_universal_cable"
+			}
+			id: "006A8FE699814ACF"
+			rewards: [{
+				count: 8
+				id: "6ED836700300EB41"
+				item: {
+					count: 1
+					id: "mekanism:basic_universal_cable"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "78086AB26DD52D5E"
+				item: { count: 1, id: "mekanism:basic_universal_cable" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["006A8FE699814ACF"]
+			icon: {
+				id: "ae2:energy_acceptor"
+			}
+			id: "55BE575B4FA47AF2"
+			rewards: [{
+				id: "30704F85BD7447DE"
+				item: {
+					count: 1
+					id: "appflux:fe_1k_cell"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5C5DCE04DFFB6FDF"
+				item: { count: 1, id: "ae2:energy_acceptor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55BE575B4FA47AF2"]
+			icon: {
+				id: "mekanismgenerators:solar_generator"
+			}
+			id: "0442F65A5CFC925F"
+			rewards: [{
+				id: "6C1C8819AC4D2B16"
+				item: {
+					count: 1
+					id: "mekanismgenerators:solar_generator"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "275B15B20F1145E0"
+				item: { count: 1, id: "mekanismgenerators:solar_generator" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0442F65A5CFC925F"]
+			icon: {
+				id: "mekanismgenerators:wind_generator"
+			}
+			id: "0DBC077DA650183E"
+			rewards: [{
+				id: "78B7573CD06D540E"
+				item: {
+					count: 1
+					id: "mekanismgenerators:wind_generator"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2EE143AD3BB8FC4F"
+				item: { count: 1, id: "mekanismgenerators:wind_generator" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0DBC077DA650183E"]
+			icon: {
+				id: "mekanismgenerators:advanced_solar_generator"
+			}
+			id: "16C620FD81B5EFA8"
+			rewards: [{
+				id: "3232A7A0A353D1C2"
+				item: {
+					count: 1
+					id: "mekanismgenerators:advanced_solar_generator"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "322C4DAC06D0292C"
+				item: { count: 1, id: "mekanismgenerators:advanced_solar_generator" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16C620FD81B5EFA8"]
+			icon: {
+				id: "mekanismgenerators:gas_burning_generator"
+			}
+			id: "3A409FF89D65371F"
+			rewards: [{
+				id: "081570DCA807116B"
+				item: {
+					count: 1
+					id: "mekanismgenerators:gas_burning_generator"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4686DF170F2229D9"
+				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16C620FD81B5EFA8"]
+			icon: {
+				id: "mekanismgenerators:bio_generator"
+			}
+			id: "6E4BD938600A7047"
+			rewards: [{
+				id: "6E76BFB02943612F"
+				item: {
+					count: 1
+					id: "mekanismgenerators:bio_generator"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "65F5327632AC5BBF"
+				item: { count: 1, id: "mekanismgenerators:bio_generator" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16C620FD81B5EFA8"]
+			icon: {
+				id: "mekanismgenerators:advanced_solar_generator"
+			}
+			id: "1881B3D163C70B23"
+			rewards: [{
+				count: 8
+				id: "669ED3D5FFE29857"
+				item: {
+					count: 1
+					id: "mekanism:basic_universal_cable"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1EA00421AADE7EE1"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["149667569D8B0C54"]
+			icon: {
+				id: "powah:dielectric_paste"
+			}
+			id: "04D89F136D92CF86"
+			rewards: [{
+				count: 8
+				id: "3180DE5F3E210D58"
+				item: {
+					count: 1
+					id: "powah:dielectric_paste"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "712A9604035F79A8"
+				item: { count: 1, id: "powah:dielectric_paste" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["04D89F136D92CF86"]
+			icon: {
+				id: "powah:dielectric_casing"
+			}
+			id: "0E30D893857DE70A"
+			rewards: [{
+				count: 2
+				id: "67A1158AD92449E0"
+				item: {
+					count: 1
+					id: "powah:dielectric_casing"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7F4D6A2FB8ECAABF"
+				item: { count: 1, id: "powah:dielectric_casing" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E30D893857DE70A"]
+			icon: {
+				id: "powah:furnator_starter"
+			}
+			id: "0F68D7C926CBAB1C"
+			rewards: [{
+				count: 4
+				id: "35B5DAD47B7D4AA8"
+				item: {
+					count: 1
+					id: "powah:energy_cable_starter"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "33FB98B29EF34366"
+				item: { count: 1, id: "powah:furnator_starter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0F68D7C926CBAB1C"]
+			icon: {
+				id: "powah:energy_cable_starter"
+			}
+			id: "23ED9D91077BDA01"
+			rewards: [{
+				count: 8
+				id: "3485594EF7D23A61"
+				item: {
+					count: 1
+					id: "powah:energy_cable_starter"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "2ECC0F3F1ACBE22C"
+				item: { count: 1, id: "powah:energy_cable_starter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["23ED9D91077BDA01"]
+			icon: {
+				id: "powah:energy_cell_starter"
+			}
+			id: "2654BB888CE78657"
+			rewards: [{
+				id: "26DA9238B5AC9FBA"
+				item: {
+					count: 1
+					id: "powah:energy_cell_starter"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "51911FE67CA99D54"
+				item: { count: 1, id: "powah:energy_cell_starter" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2654BB888CE78657"]
+			icon: {
+				id: "powah:energizing_orb"
+			}
+			id: "4A6DEF8BE52B2CF2"
+			rewards: [{
+				count: 2
+				id: "1DC1CFA14DCC4F3B"
+				item: {
+					count: 1
+					id: "powah:steel_energized"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2DEAAFADBDB79E8E"
+					item: { count: 1, id: "powah:energizing_orb" }
+					type: "item"
+				}
+				{
+					id: "0E89DB135F95C389"
+					item: { count: 1, id: "powah:steel_energized" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4A6DEF8BE52B2CF2"]
+			icon: {
+				id: "powah:player_transmitter_starter"
+			}
+			id: "3F22376A724D0AB9"
+			rewards: [{
+				id: "68DA86F946ED1227"
+				item: {
+					count: 1
+					id: "powah:energy_cell_starter"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5057E0323A57E20D"
+				item: { count: 1, id: "powah:player_transmitter_starter" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3F22376A724D0AB9"]
+			icon: {
+				id: "powah:energy_cell_starter"
+			}
+			id: "13896E646C7148ED"
+			rewards: [{
+				id: "45167988B17AAE11"
+				item: {
+					count: 1
+					id: "powah:energy_cell_starter"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "14887744DE30949D"
+				type: "checkmark"
+			}]
+			x: 20.0d
+			y: 6.0d
+		}
+	]
+}

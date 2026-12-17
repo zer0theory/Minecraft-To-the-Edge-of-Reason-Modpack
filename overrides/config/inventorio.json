@@ -1,0 +1,13 @@
+{
+  "SwappedHands": false,
+  "SegmentedHotbar": "OFF",
+  "ScrollWheelUtilityBelt": "OFF",
+  "SkipEmptyUtilitySlots": true,
+  "UseItemAppliesToOffhand": false,
+  "CanThrowUnloyalTrident": false,
+  "DarkTheme": false,
+  "AggressiveButtonRemoval": false,
+  "ToggleButton": true,
+  "CenteredScreen": true,
+  "CuriosOpenByDefault": false
+}
