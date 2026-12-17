@@ -1,0 +1,9 @@
+{
+  costs_limits: {
+    exhaustion_per_block: 20.0d
+    experience_per_block: 0.0d
+    max_blocks: 64
+  }
+  require_tool: false
+  require_valid_tool_for_block: false
+}

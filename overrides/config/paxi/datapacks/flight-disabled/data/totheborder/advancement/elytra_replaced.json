@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "has_elytra": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:elytra"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "totheborder:elytra_replaced"
+  }
+}
